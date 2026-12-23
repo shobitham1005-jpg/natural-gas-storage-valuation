@@ -8,7 +8,7 @@ Inspired by the structure of bank quantitative research case studies: a commodit
 
 ![Project dashboard](dashboard_preview.png)
 
-**[Open the live interactive dashboard](https://shobitham1005-jpg.github.io/natural-gas-storage-valuation/dashboard.html)** (rotate the 3D charts, hover for values) · [3D storage value surface](https://shobitham1005-jpg.github.io/natural-gas-storage-valuation/storage_value_3d.html)
+**[Open the live interactive dashboard](https://shobitham1005-jpg.github.io/natural-gas-storage-valuation/dashboard.html)** (rotate the two 3D charts, hover for values)
 
 ---
 
@@ -86,7 +86,7 @@ For every buy month and sell month, the median contract value across 2015–2026
 
 - **Best historical window: buy April–June, sell in January** (median ≈ +$0.4M per 1M MMBtu).
 - Most other combinations lose money after costs: storage only pays when the buy–sell spread clearly exceeds the cost of carry.
-- An interactive 3D version is in `storage_value_3d.html` (open in a browser and drag to rotate).
+- Interactive 3D versions of this chart and the price landscape are in the [live dashboard](https://shobitham1005-jpg.github.io/natural-gas-storage-valuation/dashboard.html).
 
 ---
 
