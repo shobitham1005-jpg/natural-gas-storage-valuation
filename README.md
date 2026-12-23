@@ -8,7 +8,7 @@ Inspired by the structure of bank quantitative research case studies: a commodit
 
 ![Project dashboard](dashboard_preview.png)
 
-*Interactive version: open `dashboard.html` in a browser.*
+**[Open the live interactive dashboard](https://shobitham1005-jpg.github.io/natural-gas-storage-valuation/dashboard.html)** (rotate the 3D charts, hover for values) · [3D storage value surface](https://shobitham1005-jpg.github.io/natural-gas-storage-valuation/storage_value_3d.html)
 
 ---
 
